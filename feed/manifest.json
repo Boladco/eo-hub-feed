@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "2026-12-09T05:40:37.620Z",
+  "checkedAt": "2026-12-09T05:40:50.487Z",
+  "patch": "patch.json",
+  "sha256": "45ec149f59fe17bd340f0db6f36621d6376f7a8f66be49bf0c3911654c9770f3",
+  "bytes": 672248,
+  "counts": {
+    "newExhibitors": 294,
+    "updatedExhibitors": 423,
+    "products": 376,
+    "removedProducts": 17,
+    "brochures": 103,
+    "news": 38
+  },
+  "sources": {
+    "idexEvent": 9,
+    "failedPages": {
+      "exhibitors": [],
+      "products": [],
+      "brochures": [
+        1,
+        2
+      ],
+      "press": []
+    }
+  }
+}
